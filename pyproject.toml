@@ -1,0 +1,12 @@
+[project]
+name = "mcp-prod-new"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "exa-py>=2.10.2",
+    "fastapi>=0.135.3",
+    "mcp[cli]>=1.27.0",
+    "python-dotenv>=1.2.2",
+]
